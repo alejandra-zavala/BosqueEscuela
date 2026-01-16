@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bosque Escuela | TESJI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="estilos.css">
+
+
+</head>
+
+<body>
+
+<audio id="musica" loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="control-musica">
+<button onclick="toggleMusica()">🎵 Música</button>
+</div>
+
+<section class="banner">
+<div class="banner-texto">
+<h1>TECNOLÓGICO DE ESTUDIOS SUPERIORES DE JILOTEPEC</h1>
+<p>🌿 Bosque Escuela🌿</p>
+</div>
+</section>
+
+<nav>
+<a href="#bosque">¿Qué es?</a>
+<a href="#arboles">Árboles</a>
+</nav>
+
+<main class="contenedor">
+
+<section id="bosque" class="tarjeta intro">
+<h2>🌱 ¿Qué es el Bosque Escuela?</h2>
+<p>
+Para TESJI bosque escuela es un espacio natural creado dentro de la institución educativa, 
+que funciona como un modelo de aprendizaje ambiental, donde estudiantes
+y docentes aprenden directamente en contacto con la naturaleza mientras participan en
+la reforestación y el cuidado del entorno
+</p>
+<p>
+    🎯 ¿Cuáles son sus propósitos?
+<br>
+Restaurar ecosistemas:
+Contribuir a la recuperación de zonas degradadas mediante la plantación de árboles.
+<br>
+Fomentar una cultura forestal:
+Construir una conciencia ambiental profunda y participativa desde las aulas.
+<br>
+Involucrar a la comunidad:
+Integrar a estudiantes, docentes, autoridades y ciudadanía en acciones ambientales.
+<br>
+Proteger la biodiversidad:
+Cuidar tanto los bosques como la fauna y los ecosistemas asociados.
+<br>
+Fortalecer el sentido de pertenencia:
+Hacer que los estudiantes se sientan parte activa del cuidado de su entorno y su escuela.
+</p>
+<p class="mensaje">A continuación se presentan algunos de los ejemplares disponibles
+     👉Da clic en cada árbol para conocer su información.</p>
+</section>
+
+<section id="arboles" class="tarjeta">
+<h2>Tipos de arboles existentes en el bosque escuela</h2>
+
+   <div class="info-tipo">
+        <h4>🍎 Árboles Frutales</h4>
+        <p>
+            Son árboles que se cultivan principalmente para producir frutos comestibles.
+            Además de proporcionar alimento, contribuyen al equilibrio ambiental y pueden
+            aprovecharse de forma sostenible.
+        </p>
+    </div>
+<div class="galeria">
+
+<div class="card durazno" onclick="mostrarInfo(
+'Durazno','du.jpeg',
+'Árbol frutal de tamaño mediano que produce frutos dulces y jugosos.',
+'Empieza a dar frutos entre 2 y 4 años.',
+'Suelo bien drenado, riego regular, poda anual y sol directo.',
+'Fruto muy apreciado por su valor nutricional.'
+)">
+<img src="du.jpeg"><span>Durazno</span>
+</div>
+
+<div class="card chabacano" onclick="mostrarInfo(
+'Chabacano','cha.jpg',
+'Árbol pequeño a mediano con frutos aromáticos y dulces.',
+'Produce frutos entre 3 y 4 años.',
+'Suelo fértil, riego moderado, sol directo y buena ventilación.',
+'Rico en vitaminas A y C.'
+)">
+<img src="cha.jpg"><span>Chabacano</span>
+</div>
+
+<div class="card pera" onclick="mostrarInfo(
+'Pera','pe.jpeg',
+'Árbol frutal de tamaño mediano que produce frutos jugosos.',
+'Da frutos entre 3 y 5 años.',
+'Suelo profundo, riego constante, poda y protección contra heladas.',
+'Se cultiva en climas templados.'
+)">
+<img src="pe.jpeg"><span>Pera</span>
+</div>
+
+<div class="card manzana" onclick="mostrarInfo(
+'Manzana','man.jpg',
+'Árbol frutal resistente y productivo.',
+'Empieza a producir entre 3 y 5 años.',
+'Riego regular, poda anual y control de plagas.',
+'Uno de los frutos más consumidos.'
+)">
+<img src="man.jpg"><span>Manzana</span>
+</div>
+
+</div>
+
+<div class="info-tipo">
+        <h4>🌲 Árboles Forestales</h4>
+        <p>
+            Son árboles que forman parte de los bosques y se utilizan para reforestación,
+            conservación del suelo y producción de madera. Ayudan a mantener la biodiversidad
+            y a regular el clima.
+        </p>
+    </div>
+<div class="galeria">
+
+<div class="card pino" onclick="mostrarInfo(
+'Pino','pi.jpeg',
+'Árbol forestal de gran tamaño.',
+'15 a 30 años.',
+'Poco riego, sol directo y mantenimiento mínimo.',
+'Fundamental para la reforestación.'
+)">
+<img src="pi.jpeg"><span>Pino</span>
+</div>
+
+<div class="card ayacahuite" onclick="mostrarInfo(
+'Ayacahuite','ayaca.jpeg',
+'Pino mexicano usado en conservación ambiental.',
+'20 a 40 años.',
+'Suelos húmedos, riego moderado y climas fríos.',
+'Especie nativa de México.'
+)">
+<img src="ayaca.jpeg"><span>Ayacahuite</span>
+</div>
+
+</div>
+
+<div class="info-tipo">
+        <h4>🌿 Árbol Maderable</h4>
+        <p>
+            Son árboles que se cultivan para obtener madera utilizada en la construcción,
+            muebles y otros productos. Su aprovechamiento debe ser responsable para
+            cuidar el medio ambiente.
+        </p>
+    </div>
+<div class="galeria">
+
+<div class="card ahuehuete" onclick="mostrarInfo(
+'Ahuehuete','ahue2.jpeg',
+'Árbol nacional de México, muy longevo.',
+'50 a 100 años.',
+'Suelos húmedos, riego abundante y sol directo.',
+'Símbolo histórico y cultural.'
+)">
+<div class="doble-img">
+    <img src="ahue.jpeg" alt="Ahuehuete 1">
+    <img src="ahue2.jpeg" alt="Ahuehuete 2">
+</div>
+
+
+<span>Ahuehuete</span>
+</div>
+
+
+</div>
+</section>
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal" onclick="cerrarInfo()">
+<div class="modal-box" onclick="event.stopPropagation()">
+<button class="cerrar" onclick="cerrarInfo()">✖</button>
+<img id="modalImg" class="modal-img">
+<div class="modal-texto">
+<h2 id="titulo"></h2>
+<p><strong>🌿 Descripción</strong><br><span id="descripcion"></span></p>
+<p><strong>⏳ Tiempo de crecimiento</strong><br><span id="crecimiento"></span></p>
+<p><strong>💧 Cuidados</strong><br><span id="cuidados"></span></p>
+<p><strong>📚 Información adicional</strong><br><span id="extra"></span></p>
+</div>
+</div>
+</div>
+
+<footer>
+<p>&copy; 2026 | Bosque Escuela TESJI 🌿 | Alejandra Zavala Gonzalez</p>
+</footer>
+
+<script>
+let reproduciendo=false;
+
+function toggleMusica(){
+    const musica=document.getElementById("musica");
+    reproduciendo?musica.pause():musica.play();
+    reproduciendo=!reproduciendo;
+}
+
+function mostrarInfo(t,img,d,c,cu,e){
+    modal.style.display="flex";
+    modalImg.src=img;
+    titulo.textContent=t;
+    descripcion.textContent=d;
+    crecimiento.textContent=c;
+    cuidados.textContent=cu;
+    extra.textContent=e;
+}
+
+function cerrarInfo(){
+    modal.style.display="none";
+}
+</script>
+
+</body>
+</html>
